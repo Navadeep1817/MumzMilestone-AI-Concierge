@@ -1,0 +1,205 @@
+[
+  {
+    "id": "p1",
+    "name_en": "Philips Avent Natural Baby Bottle",
+    "name_ar": "فيليبس أفينت رضاعة طبيعية للأطفال",
+    "category": "Feeding",
+    "price": 65,
+    "currency": "AED",
+    "image": "assets/p1.png",
+    "link": "https://www.mumzworld.com/search?q=Philips+Avent+Natural+Baby+Bottle",
+    "description_en": "Natural way to bottle feed. Wide breast-shaped nipple promotes natural latch on similar to the breast.",
+    "description_ar": "الطريقة الطبيعية للرضاعة بالرضاعة. الحلمة العريضة على شكل ثدي تعزز الالتصاق الطبيعي المشابه للثدي.",
+    "milestones": ["newborn", "weaning"],
+    "reviews": [
+      {
+        "user": "Sarah M.",
+        "rating": 5,
+        "comment_en": "Best bottle for transitioning from breastfeeding. My baby took it instantly.",
+        "comment_ar": "أفضل رضاعة للانتقال من الرضاعة الطبيعية. طفلي قبلها على الفور."
+      }
+    ]
+  },
+  {
+    "id": "p2",
+    "name_en": "Sophie la Girafe Teether",
+    "name_ar": "عضاضة الزرافة صوفي",
+    "category": "Teething",
+    "price": 95,
+    "currency": "AED",
+    "image": "assets/p2.png",
+    "link": "https://www.mumzworld.com/search?q=Sophie+la+Girafe+Teether",
+    "description_en": "Made of 100% natural rubber. Soft and flexible to soothe baby's sore gums.",
+    "description_ar": "مصنوعة من المطاط الطبيعي 100٪. ناعمة ومرنة لتهدئة لثة الطفل الملتهبة.",
+    "milestones": ["teething", "4-6 months"],
+    "reviews": [
+      {
+        "user": "Mona A.",
+        "rating": 5,
+        "comment_en": "A lifesaver during teething! Highly recommend.",
+        "comment_ar": "منقذة للحياة أثناء التسنين! نوصي بها بشدة."
+      }
+    ]
+  },
+  {
+    "id": "p3",
+    "name_en": "Pampers Premium Care Diapers - Size 1",
+    "name_ar": "حفاضات بامبرز عناية مميزة - مقاس 1",
+    "category": "Diapering",
+    "price": 120,
+    "currency": "AED",
+    "link": "https://www.mumzworld.com/search?q=Pampers+Premium+Care+Diapers",
+    "description_en": "Silky soft protection for your newborn. Breathable materials for skin health.",
+    "description_ar": "حماية ناعمة كالحرير لمولودك الجديد. مواد تسمح بمرور الهواء لصحة الجلد.",
+    "milestones": ["newborn"],
+    "reviews": [
+      {
+        "user": "Fatima S.",
+        "rating": 5,
+        "comment_en": "No leaks and very soft on the skin.",
+        "comment_ar": "لا تسرب وناعمة جدا على الجلد."
+      }
+    ]
+  },
+  {
+    "id": "p4",
+    "name_en": "BabyBjorn Bouncer Bliss",
+    "name_ar": "كرسي بيبي بيورن باونسر بليس",
+    "category": "Gear",
+    "price": 850,
+    "currency": "AED",
+    "image": "assets/p4.png",
+    "link": "https://www.mumzworld.com/search?q=BabyBjorn+Bouncer+Bliss",
+    "description_en": "Ergonomic bouncer with natural rocking. Provides support for baby's back, neck and head.",
+    "description_ar": "هزاز مريح مع هز طبيعي. يوفر الدعم لظهر الطفل ورقبته ورأسه.",
+    "milestones": ["0-2 years", "sleep", "play"],
+    "reviews": [
+      {
+        "user": "Noor H.",
+        "rating": 5,
+        "comment_en": "Pricey but worth every penny. My baby loves it.",
+        "comment_ar": "غالي الثمن ولكنه يستحق كل فلس. طفلي يحبها."
+      }
+    ]
+  },
+  {
+    "id": "p21",
+    "name_en": "Mustela No-Rinse Cleansing Water",
+    "name_ar": "موستيلا ماء منظف لا يشطف",
+    "category": "Baby Care",
+    "price": 75,
+    "currency": "AED",
+    "link": "https://www.mumzworld.com/search?q=Mustela+No+Rinse+Cleansing+Water",
+    "description_en": "Gentle cleansing water for baby's face and diaper area. No-rinse formula.",
+    "description_ar": "ماء منظف لطيف لوجه الطفل ومنطقة الحفاض. تركيبة لا تشطف.",
+    "milestones": ["newborn", "hygiene"],
+    "reviews": [
+      {
+        "user": "Elena G.",
+        "rating": 5,
+        "comment_en": "Smells amazing and so convenient for quick cleanups.",
+        "comment_ar": "رائحته مذهلة ومريح للغاية للتنظيف السريع."
+      }
+    ]
+  },
+  {
+    "id": "p22",
+    "name_en": "Cetaphil Baby Gentle Wash & Shampoo",
+    "name_ar": "سيتافيل بيبي غسول وشامبو لطيف",
+    "category": "Baby Care",
+    "price": 55,
+    "currency": "AED",
+    "link": "https://www.mumzworld.com/search?q=Cetaphil+Baby+Gentle+Wash",
+    "description_en": "Tear-free formula that cleanses without drying. Ideal for sensitive skin.",
+    "description_ar": "تركيبة خالية من الدموع تنظف دون تجفيف. مثالي للبشرة الحساسة.",
+    "milestones": ["bath time", "newborn"],
+    "reviews": [
+      {
+        "user": "Dana S.",
+        "rating": 5,
+        "comment_en": "The only wash that doesn't irritate my baby's eczema.",
+        "comment_ar": "الغسول الوحيد الذي لا يهيج أكزيما طفلي."
+      }
+    ]
+  },
+  {
+    "id": "p24",
+    "name_en": "WaterWipes Biodegradable Baby Wipes",
+    "name_ar": "واتر وايبس مناديل مبللة للأطفال قابلة للتحلل",
+    "category": "Diapering",
+    "price": 25,
+    "currency": "AED",
+    "link": "https://www.mumzworld.com/search?q=WaterWipes",
+    "description_en": "The world's purest baby wipes. 99.9% water and a drop of fruit extract.",
+    "description_ar": "أنقى مناديل مبللة للأطفال في العالم. 99.9٪ ماء وقطرة من مستخلص الفاكهة.",
+    "milestones": ["newborn", "diapering"],
+    "reviews": [
+      {
+        "user": "Mona T.",
+        "rating": 5,
+        "comment_en": "Only wipes I trust for my newborn's skin.",
+        "comment_ar": "المناديل الوحيدة التي أثق بها لبشرة طفلي حديث الولادة."
+      }
+    ]
+  },
+  {
+    "id": "p25",
+    "name_en": "Sudocrem Antiseptic Healing Cream",
+    "name_ar": "سودوكريم كريم شفاء مطهر",
+    "category": "Diapering",
+    "price": 35,
+    "currency": "AED",
+    "link": "https://www.mumzworld.com/search?q=Sudocrem",
+    "description_en": "Clinically proven to soothe and heal diaper rash.",
+    "description_ar": "ثبت سريريا أنه يهدئ ويعالج طفح الحفاض.",
+    "milestones": ["diaper rash", "skin care"],
+    "reviews": [
+      {
+        "user": "Fatima Z.",
+        "rating": 5,
+        "comment_en": "Works like magic on diaper rash.",
+        "comment_ar": "يعمل مثل السحر على طفح الحفاض."
+      }
+    ]
+  },
+  {
+    "id": "p26",
+    "name_en": "Johnson's Baby Soap",
+    "name_ar": "صابون جونسون للأطفال",
+    "category": "Bath",
+    "price": 10,
+    "currency": "AED",
+    "link": "https://www.mumzworld.com/search?q=Johnson+s+Baby+Soap",
+    "description_en": "Classic mild baby soap for soft skin.",
+    "description_ar": "صابون أطفال معتدل كلاسيكي لبشرة ناعمة.",
+    "milestones": ["bath time"],
+    "reviews": [
+      {
+        "user": "Hiba R.",
+        "rating": 4,
+        "comment_en": "Smells like childhood. Very gentle.",
+        "comment_ar": "رائحته مثل الطفولة. لطيف للغاية."
+      }
+    ]
+  },
+  {
+    "id": "p27",
+    "name_en": "Aveeno Baby Daily Moisture Lotion",
+    "name_ar": "أفينو بيبي لوشن مرطب يومي",
+    "category": "Baby Care",
+    "price": 60,
+    "currency": "AED",
+    "link": "https://www.mumzworld.com/search?q=Aveeno+Baby+Lotion",
+    "description_en": "Fragrance-free lotion with natural oatmeal to soothe and protect baby's skin.",
+    "description_ar": "لوشن خالي من العطور مع دقيق الشوفان الطبيعي لتهدئة وحماية بشرة الطفل.",
+    "milestones": ["skin care", "dry skin"],
+    "reviews": [
+      {
+        "user": "Nadia V.",
+        "rating": 5,
+        "comment_en": "Keeps my baby's skin hydrated all day.",
+        "comment_ar": "يحافظ على رطوبة بشرة طفلي طوال اليوم."
+      }
+    ]
+  }
+]

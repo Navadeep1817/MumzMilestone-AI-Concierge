@@ -1,0 +1,12 @@
+venv/
+.env
+__pycache__/
+*.pyc
+scratch/
+.gemini/
+.git/
+*.pdf
+media/
+data/parenting_kb.md.bak
+frontend/assets/*.png
+# But keep the actual assets if any

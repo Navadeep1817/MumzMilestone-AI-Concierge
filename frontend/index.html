@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MumzMilestone Guide | AI Concierge</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&family=Noto+Sans+Arabic:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="app-container">
+        <header>
+            <div class="logo">
+                <span class="mumz">mumz</span><span class="milestone">Milestone</span>
+                <span class="badge">AI Concierge</span>
+            </div>
+            <nav class="mode-switcher">
+                <button class="mode-btn active" data-mode="concierge">Concierge</button>
+                <button class="mode-btn" data-mode="gift_finder">Gift Finder</button>
+                <button class="mode-btn" data-mode="health_triage">Health Triage</button>
+                <button class="mode-btn" data-mode="pregnancy_timeline">Timeline</button>
+            </nav>
+            <div class="header-actions">
+                <button id="toggleNight" class="icon-btn" title="Night Mode">
+                    <svg viewBox="0 0 24 24" width="20" height="20"><path fill="currentColor" d="M12 3c-4.97 0-9 4.03-9 9s4.03 9 9 9 9-4.03 9-9c0-.46-.04-.92-.1-1.36-.98 1.37-2.58 2.26-4.4 2.26-2.98 0-5.4-2.42-5.4-5.4 0-1.81.89-3.42 2.26-4.4-.44-.06-.9-.1-1.36-.1z"/></svg>
+                </button>
+                <div class="lang-switch">
+                    <button id="toggleLang">العربية</button>
+                </div>
+            </div>
+        </header>
+
+        <main>
+            <div class="chat-wrapper" id="chatWrapper">
+                <div class="welcome-card">
+                    <h1>Expert advice for every milestone.</h1>
+                    <p>Your personalized AI concierge for the journey of motherhood.</p>
+                    <div class="milestone-timeline">
+                        <div class="m-point" data-q="Newborn essentials"><span>0m</span></div>
+                        <div class="m-point" data-q="Teething relief"><span>4m+</span></div>
+                        <div class="m-point" data-q="Starting solids"><span>6m+</span></div>
+                        <div class="m-point" data-q="Walking safety"><span>12m+</span></div>
+                        <div class="m-point" data-q="Potty training"><span>2y+</span></div>
+                    </div>
+                    <div class="suggestions">
+                        <button class="suggest-btn">"My baby is starting to walk"</button>
+                        <button class="suggest-btn">"Starting solids at 6 months"</button>
+                        <button class="suggest-btn">"How to soothe a teething baby?"</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="input-area">
+                <div class="input-container">
+                    <input type="text" id="userInput" placeholder="Ask your concierge..." autocomplete="off">
+                    <button id="sendBtn">
+                        <svg viewBox="0 0 24 24" width="24" height="24"><path fill="currentColor" d="M2.01 21L23 12 2.01 3 2 10l15 2-15 2z"/></svg>
+                    </button>
+                </div>
+                <div id="statusIndicator" class="status-indicator"></div>
+            </div>
+        </main>
+    </div>
+
+    <!-- Templates -->
+    <template id="botMessageTemplate">
+        <div class="message bot-message">
+            <div class="avatar">M</div>
+            <div class="content">
+                <div class="advice-header">
+                    <div class="advice"></div>
+                    <button class="copy-btn" title="Copy Advice">
+                        <svg viewBox="0 0 24 24" width="16" height="16"><path fill="currentColor" d="M16 1H4c-1.1 0-2 .9-2 2v14h2V3h12V1zm3 4H8c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h11c1.1 0 2-.9 2-2V7c0-1.1-.9-2-2-2zm0 16H8V7h11v14z"/></svg>
+                    </button>
+                </div>
+                <div class="recommendations"></div>
+            </div>
+        </div>
+    </template>
+
+    <template id="userMessageTemplate">
+        <div class="message user-message">
+            <div class="content"></div>
+        </div>
+    </template>
+
+    <template id="productCardTemplate">
+        <div class="product-card">
+            <div class="product-image">
+                <img src="" alt="Product">
+            </div>
+            <div class="product-info">
+                <span class="category"></span>
+                <h3></h3>
+                <p class="desc"></p>
+                <div class="price-row">
+                    <span class="price"></span>
+                </div>
+            </div>
+            <div class="verdict">
+                <strong>Mums' Verdict:</strong>
+                <p></p>
+            </div>
+            <a class="buy-btn" target="_blank">View on Mumzworld</a>
+        </div>
+    </template>
+
+    <template id="typingTemplate">
+        <div class="message bot-message typing-msg">
+            <div class="avatar">M</div>
+            <div class="content">
+                <div class="typing-dots">
+                    <div class="dot"></div>
+                    <div class="dot"></div>
+                    <div class="dot"></div>
+                </div>
+            </div>
+        </div>
+    </template>
+
+    <script src="script.js"></script>
+</body>
+</html>
